@@ -11,7 +11,7 @@ public class DatabaseConfig {
     public static final int    PORT     = 3306;
     public static final String DATABASE = "stock_trading_db";
     public static final String USERNAME = "root";
-    public static final String PASSWORD = "Omii";          // <- set your MySQL root password
+    public static final String PASSWORD = "Omii";          // <- set MySQL root password
 
     // ── Connection pool settings ─────────────────────────────────────────────
     public static final int    MAX_POOL_SIZE        = 10;
