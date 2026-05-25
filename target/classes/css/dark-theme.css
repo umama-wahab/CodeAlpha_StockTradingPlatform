@@ -1,0 +1,547 @@
+/* ============================================================
+   dark-theme.css  — Bloomberg-inspired dark theme
+   ============================================================ */
+
+/* ── Root variables ────────────────────────────────────────── */
+.root {
+    -fx-bg-primary:      #0D1117;
+    -fx-bg-secondary:    #161B22;
+    -fx-bg-card:         #1C2128;
+    -fx-bg-hover:        #21262D;
+    -fx-accent-blue:     #1F6FEB;
+    -fx-accent-cyan:     #00BCD4;
+    -fx-gain-green:      #00C853;
+    -fx-loss-red:        #FF3B30;
+    -fx-warn-yellow:     #FFC107;
+    -fx-text-primary:    #E6EDF3;
+    -fx-text-secondary:  #8B949E;
+    -fx-border-color:    #30363D;
+    -fx-font-family:     "Consolas", "Courier New", monospace;
+    -fx-background-color: #0D1117;
+}
+
+/* ── Login ─────────────────────────────────────────────────── */
+.login-root {
+    -fx-background-color: #0D1117;
+}
+
+.brand-panel {
+    -fx-background-color: linear-gradient(to bottom, #0D1117, #161B22);
+    -fx-border-color: #30363D;
+    -fx-border-width: 0 1 0 0;
+}
+
+.brand-title {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #E6EDF3;
+    -fx-font-family: "Consolas", monospace;
+}
+
+.brand-subtitle {
+    -fx-font-size: 13px;
+    -fx-text-fill: #8B949E;
+}
+
+.feature-item {
+    -fx-font-size: 13px;
+    -fx-text-fill: #8B949E;
+}
+
+.auth-panel {
+    -fx-background-color: #0D1117;
+}
+
+.auth-tabs {
+    -fx-background-color: transparent;
+}
+
+.auth-tabs .tab-header-area .tab-header-background {
+    -fx-background-color: #161B22;
+}
+
+.auth-tabs .tab {
+    -fx-background-color: #161B22;
+    -fx-text-fill: #8B949E;
+    -fx-padding: 8 24;
+}
+
+.auth-tabs .tab:selected {
+    -fx-background-color: #0D1117;
+    -fx-text-fill: #E6EDF3;
+    -fx-border-color: #1F6FEB;
+    -fx-border-width: 0 0 2 0;
+}
+
+.auth-field {
+    -fx-background-color: #161B22;
+    -fx-text-fill: #E6EDF3;
+    -fx-prompt-text-fill: #8B949E;
+    -fx-border-color: #30363D;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 10 14;
+    -fx-font-size: 13px;
+}
+
+.auth-field:focused {
+    -fx-border-color: #1F6FEB;
+}
+
+.form-heading {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #E6EDF3;
+}
+
+/* ── Top bar ───────────────────────────────────────────────── */
+.top-bar {
+    -fx-background-color: #161B22;
+    -fx-border-color: #30363D;
+    -fx-border-width: 0 0 1 0;
+}
+
+.app-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #E6EDF3;
+    -fx-font-family: "Consolas", monospace;
+}
+
+.balance-chip {
+    -fx-background-color: #1C2128;
+    -fx-text-fill: #00C853;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-padding: 6 14;
+    -fx-background-radius: 20;
+    -fx-border-color: #30363D;
+    -fx-border-radius: 20;
+}
+
+.user-chip {
+    -fx-background-color: #1C2128;
+    -fx-text-fill: #8B949E;
+    -fx-padding: 6 14;
+    -fx-background-radius: 20;
+    -fx-border-color: #30363D;
+    -fx-border-radius: 20;
+}
+
+/* ── Sidebar ───────────────────────────────────────────────── */
+.sidebar {
+    -fx-background-color: #161B22;
+    -fx-border-color: #30363D;
+    -fx-border-width: 0 1 0 0;
+}
+
+.sidebar-section-label {
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #8B949E;
+    -fx-padding: 12 8 4 8;
+    -fx-letter-spacing: 1;
+}
+
+.nav-btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: #8B949E;
+    -fx-font-size: 13px;
+    -fx-padding: 10 14;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+    -fx-alignment: center-left;
+}
+
+.nav-btn:hover {
+    -fx-background-color: #21262D;
+    -fx-text-fill: #E6EDF3;
+}
+
+.nav-btn-active {
+    -fx-background-color: #1C2128;
+    -fx-text-fill: #1F6FEB;
+    -fx-border-color: #1F6FEB;
+    -fx-border-width: 0 0 0 3;
+    -fx-border-radius: 0;
+}
+
+/* ── Content area ──────────────────────────────────────────── */
+.main-root {
+    -fx-background-color: #0D1117;
+}
+
+.content-area {
+    -fx-background-color: #0D1117;
+}
+
+.content-scroll {
+    -fx-background-color: transparent;
+    -fx-background: #0D1117;
+}
+
+.content-scroll .viewport {
+    -fx-background-color: #0D1117;
+}
+
+/* ── Panel ─────────────────────────────────────────────────── */
+.panel-root {
+    -fx-background-color: #0D1117;
+}
+
+.panel-title {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #E6EDF3;
+    -fx-font-family: "Consolas", monospace;
+}
+
+.panel-subtitle {
+    -fx-font-size: 13px;
+    -fx-text-fill: #8B949E;
+}
+
+/* ── Summary cards ─────────────────────────────────────────── */
+.summary-card {
+    -fx-background-color: #1C2128;
+    -fx-border-color: #30363D;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+}
+
+.summary-card:hover {
+    -fx-border-color: #1F6FEB;
+}
+
+.card-title {
+    -fx-font-size: 12px;
+    -fx-text-fill: #8B949E;
+    -fx-font-weight: bold;
+}
+
+.card-value {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #E6EDF3;
+    -fx-font-family: "Consolas", monospace;
+}
+
+.summary-chip {
+    -fx-background-color: #1C2128;
+    -fx-border-color: #30363D;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+}
+
+.chip-title {
+    -fx-font-size: 11px;
+    -fx-text-fill: #8B949E;
+    -fx-font-weight: bold;
+}
+
+.chip-value {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #E6EDF3;
+    -fx-font-family: "Consolas", monospace;
+}
+
+/* ── Movers ────────────────────────────────────────────────── */
+.movers-card {
+    -fx-background-color: #1C2128;
+    -fx-border-color: #30363D;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+}
+
+.mover-row {
+    -fx-padding: 6 0;
+    -fx-border-color: #30363D;
+    -fx-border-width: 0 0 1 0;
+}
+
+.mover-symbol {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #E6EDF3;
+}
+
+.mover-price {
+    -fx-font-size: 13px;
+    -fx-text-fill: #8B949E;
+}
+
+.mover-change {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-font-family: "Consolas", monospace;
+}
+
+.section-title {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #E6EDF3;
+}
+
+/* ── Tables ────────────────────────────────────────────────── */
+.market-table {
+    -fx-background-color: #1C2128;
+    -fx-border-color: #30363D;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+}
+
+.market-table .column-header-background {
+    -fx-background-color: #161B22;
+}
+
+.market-table .column-header {
+    -fx-background-color: #161B22;
+    -fx-text-fill: #8B949E;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-padding: 10 8;
+}
+
+.market-table .table-row-cell {
+    -fx-background-color: #1C2128;
+    -fx-border-color: #30363D;
+    -fx-border-width: 0 0 1 0;
+    -fx-text-fill: #E6EDF3;
+}
+
+.market-table .table-row-cell:odd {
+    -fx-background-color: #161B22;
+}
+
+.market-table .table-row-cell:hover {
+    -fx-background-color: #21262D;
+}
+
+.market-table .table-row-cell:selected {
+    -fx-background-color: #1F6FEB22;
+}
+
+.market-table .table-cell {
+    -fx-text-fill: #E6EDF3;
+    -fx-font-size: 13px;
+    -fx-padding: 8 10;
+}
+
+/* ── Buttons ───────────────────────────────────────────────── */
+.primary-btn {
+    -fx-background-color: #1F6FEB;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-padding: 10 24;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.primary-btn:hover {
+    -fx-background-color: #388BFD;
+}
+
+.secondary-btn {
+    -fx-background-color: #21262D;
+    -fx-text-fill: #E6EDF3;
+    -fx-font-size: 13px;
+    -fx-padding: 8 16;
+    -fx-background-radius: 6;
+    -fx-border-color: #30363D;
+    -fx-border-radius: 6;
+    -fx-cursor: hand;
+}
+
+.secondary-btn:hover {
+    -fx-background-color: #30363D;
+}
+
+.icon-btn {
+    -fx-background-color: transparent;
+    -fx-font-size: 16px;
+    -fx-cursor: hand;
+    -fx-padding: 4 8;
+}
+
+.icon-btn:hover {
+    -fx-background-color: #21262D;
+    -fx-background-radius: 6;
+}
+
+.buy-btn-sm {
+    -fx-background-color: #00C85322;
+    -fx-text-fill: #00C853;
+    -fx-border-color: #00C853;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+    -fx-padding: 4 10;
+    -fx-font-size: 12px;
+    -fx-cursor: hand;
+}
+
+.buy-btn-sm:hover {
+    -fx-background-color: #00C853;
+    -fx-text-fill: white;
+}
+
+.sell-btn-sm {
+    -fx-background-color: #FF3B3022;
+    -fx-text-fill: #FF3B30;
+    -fx-border-color: #FF3B30;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+    -fx-padding: 4 10;
+    -fx-font-size: 12px;
+    -fx-cursor: hand;
+}
+
+.sell-btn-sm:hover {
+    -fx-background-color: #FF3B30;
+    -fx-text-fill: white;
+}
+
+.danger-btn-sm {
+    -fx-background-color: transparent;
+    -fx-text-fill: #FF3B30;
+    -fx-border-color: #FF3B30;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+    -fx-padding: 4 10;
+    -fx-font-size: 12px;
+    -fx-cursor: hand;
+}
+
+.danger-btn-sm:hover {
+    -fx-background-color: #FF3B30;
+    -fx-text-fill: white;
+}
+
+/* ── Form helpers ──────────────────────────────────────────── */
+.search-field {
+    -fx-background-color: #161B22;
+    -fx-text-fill: #E6EDF3;
+    -fx-prompt-text-fill: #8B949E;
+    -fx-border-color: #30363D;
+    -fx-border-radius: 20;
+    -fx-background-radius: 20;
+    -fx-padding: 8 16;
+    -fx-font-size: 13px;
+}
+
+.search-field:focused {
+    -fx-border-color: #1F6FEB;
+}
+
+.hint-label {
+    -fx-font-size: 11px;
+    -fx-text-fill: #8B949E;
+}
+
+.error-text {
+    -fx-text-fill: #FF3B30;
+    -fx-font-size: 12px;
+}
+
+.success-text {
+    -fx-text-fill: #00C853;
+    -fx-font-size: 12px;
+}
+
+.status-label {
+    -fx-padding: 8 0 0 0;
+    -fx-font-size: 12px;
+}
+
+.cost-label {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #E6EDF3;
+    -fx-font-family: "Consolas", monospace;
+}
+
+/* ── Separator ─────────────────────────────────────────────── */
+.separator {
+    -fx-background-color: #30363D;
+}
+
+/* ── ScrollBar ─────────────────────────────────────────────── */
+.scroll-bar {
+    -fx-background-color: #0D1117;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #30363D;
+    -fx-background-radius: 4;
+}
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: #8B949E;
+}
+
+/* ── ComboBox ──────────────────────────────────────────────── */
+.combo-box {
+    -fx-background-color: #161B22;
+    -fx-text-fill: #E6EDF3;
+    -fx-border-color: #30363D;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 4 8;
+}
+
+.combo-box .list-cell {
+    -fx-background-color: #161B22;
+    -fx-text-fill: #E6EDF3;
+}
+
+/* ── Spinner ───────────────────────────────────────────────── */
+.spinner {
+    -fx-background-color: #161B22;
+    -fx-border-color: #30363D;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+}
+
+.spinner .text-field {
+    -fx-background-color: #161B22;
+    -fx-text-fill: #E6EDF3;
+}
+
+/* ── Tab pane (admin) ──────────────────────────────────────── */
+.tab-pane .tab-header-area .tab-header-background {
+    -fx-background-color: #161B22;
+}
+
+.tab-pane .tab {
+    -fx-background-color: #161B22;
+    -fx-text-fill: #8B949E;
+    -fx-padding: 8 20;
+}
+
+.tab-pane .tab:selected {
+    -fx-background-color: #1C2128;
+    -fx-text-fill: #E6EDF3;
+}
+
+.tab-pane .tab-content-area {
+    -fx-background-color: #0D1117;
+}
+
+/* ── Dialog ────────────────────────────────────────────────── */
+.dialog-pane {
+    -fx-background-color: #1C2128;
+}
+
+.dialog-pane .header-panel {
+    -fx-background-color: #161B22;
+}
+
+.dialog-pane .content {
+    -fx-background-color: #1C2128;
+    -fx-text-fill: #E6EDF3;
+}
+
+.dialog-pane .label {
+    -fx-text-fill: #E6EDF3;
+}

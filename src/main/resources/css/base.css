@@ -1,0 +1,89 @@
+/* ============================================================
+   base.css  — Shared layout and structural styles
+   ============================================================ */
+
+* {
+    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+
+.label {
+    -fx-font-size: 13px;
+}
+
+/* ── Scroll pane ─────────────────────────────────────────── */
+.scroll-pane {
+    -fx-border-color: transparent;
+    -fx-background-insets: 0;
+    -fx-padding: 0;
+}
+
+.scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar:horizontal { -fx-pref-height: 8px; }
+.scroll-bar:vertical   { -fx-pref-width:  8px; }
+
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-padding: 0;
+    -fx-background-color: transparent;
+}
+
+.scroll-bar .increment-arrow,
+.scroll-bar .decrement-arrow {
+    -fx-shape: "";
+    -fx-padding: 0;
+}
+
+/* ── TableView reset ─────────────────────────────────────── */
+.table-view {
+    -fx-selection-bar: transparent;
+    -fx-selection-bar-non-focused: transparent;
+}
+
+.table-view .table-row-cell:selected .table-cell {
+    -fx-text-fill: inherit;
+}
+
+.table-view:focused .table-row-cell:selected {
+    -fx-background-color: derive(-fx-accent, 80%);
+}
+
+/* ── Tooltip ─────────────────────────────────────────────── */
+.tooltip {
+    -fx-background-color: #21262D;
+    -fx-text-fill: #E6EDF3;
+    -fx-border-color: #30363D;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-font-size: 12px;
+    -fx-padding: 6 10;
+}
+
+/* ── Alert dialog ────────────────────────────────────────── */
+.alert .header-panel .label {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+/* ── Button base ─────────────────────────────────────────── */
+.button {
+    -fx-cursor: hand;
+}
+
+.button:disabled {
+    -fx-opacity: 0.5;
+    -fx-cursor: default;
+}
+
+/* ── TextField ───────────────────────────────────────────── */
+.text-field {
+    -fx-font-size: 13px;
+}
+
+/* ── Separator ───────────────────────────────────────────── */
+.separator .line {
+    -fx-border-style: solid;
+    -fx-border-width: 1;
+}

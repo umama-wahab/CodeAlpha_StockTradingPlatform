@@ -1,0 +1,23 @@
+module com.stocktrading {
+    requires javafx.controls;
+    requires javafx.fxml;
+    requires javafx.graphics;
+    requires javafx.base;
+    requires java.sql;
+    requires com.mysql.cj;
+    requires at.favre.lib.bcrypt;
+    requires com.opencsv;
+    requires org.apache.commons.lang3;
+
+    opens com.stocktrading to javafx.fxml;
+    opens com.stocktrading.model to javafx.base;
+    opens com.stocktrading.ui to javafx.fxml;
+    opens com.stocktrading.controller to javafx.fxml;
+
+    exports com.stocktrading;
+    exports com.stocktrading.model;
+    exports com.stocktrading.service;
+    exports com.stocktrading.database;
+    exports com.stocktrading.ui;
+    exports com.stocktrading.utils;
+}
